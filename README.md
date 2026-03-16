@@ -40,6 +40,8 @@ Agent 会自动扫描项目并向你提问，回答后生成项目配置并开�
 3. 执行完成后按 `templates/task-report.md` 格式写完成报告
 4. 规划 Agent 审查 report，写下一轮 plan
 
+每一步要用的提示词都在 `templates/prompts.md` 里，复制即用。
+
 ## 目录说明
 
 ```
@@ -56,7 +58,8 @@ ai-dev-protocol/
 │   ├── project-context.md      #   项目上下文快照（访谈结论）
 │   ├── milestone-closeout.md   #   里程碑交接文档
 │   ├── task-plan.md            #   任务规格书（多 Agent 协作用）
-│   └── task-report.md          #   任务完成报告（多 Agent 协作用）
+│   ├── task-report.md          #   任务完成报告（多 Agent 协作用）
+│   └── prompts.md              #   提示词模板（开新会话时直接复制）
 ├── adapters/                   # 技术栈适配参考
 │   ├── react-node-monorepo.md  #   React + Node + TypeScript monorepo
 │   └── python-fastapi.md       #   Python + FastAPI
