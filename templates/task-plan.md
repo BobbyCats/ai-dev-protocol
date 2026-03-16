@@ -93,4 +93,4 @@
 
 ---
 
-*此模板由 ai-dev-protocol 提供 — 修改模板请更新 `ai-dev-protocol/templates/task-plan.md`*
+*此模板由 [AI Dev Protocol](https://github.com/BobbyCats/ai-dev-protocol) 提供*
