@@ -1,0 +1,71 @@
+# {{PROJECT_NAME}} — Agent 开发指南
+
+> 本文件是 AI Agent 的工作入口。开始任何任务前先读完本文件。
+
+## 项目简介
+
+**一句话**：{{PROJECT_DESCRIPTION}}
+
+**技术栈**：{{TECH_STACK}}
+
+**包管理**：{{PACKAGE_MANAGER}}
+
+## 目录结构
+
+```
+{{DIRECTORY_STRUCTURE}}
+```
+
+## 常用命令
+
+```bash
+# 启动开发
+{{DEV_COMMAND}}
+
+# 运行测试
+{{TEST_COMMAND}}
+
+# 质量检查（提交前）
+{{CHECK_COMMAND}}
+
+# 数据库（如适用）
+{{DB_COMMAND}}
+```
+
+## 非协商红线
+
+> 以下规则来自用户明确声明，不得违反，不得"优化"掉。
+
+{{RED_LINES}}
+
+## 开发约定
+
+**代码规范**
+- 文件命名：`kebab-case.ts` / `PascalCase.tsx`
+- 函数：单一职责，参数不超过 4 个，早返回减少嵌套
+- 禁止：`any` 类型、空 catch、魔法数字、复制粘贴相同逻辑
+
+**Git 规范**
+- 分支：`feature/*` / `fix/*`，从 develop 切出
+- 提交：`feat|fix|docs|refactor|test|chore: 简短描述`
+- 不提交：.env、密钥、node_modules、编译产物
+
+**质量门**
+- 开发中：`{{CHECK_QUICK_COMMAND}}`
+- 提交前：`{{CHECK_PRECOMMIT_COMMAND}}`
+- 功能完成：`{{CHECK_SHIP_COMMAND}}`
+
+## 文档维护
+
+- README.md：启动方式或环境变量变化时更新
+- bugfix-log.md：修复非显而易见的 bug 后记录
+- docs/milestones/：功能阶段完成后写交接文档
+
+## 特殊约定
+
+{{SPECIAL_CONVENTIONS}}
+
+---
+
+> 本文件由 AI Dev Protocol 的入职问答流程生成。
+> 更多方法论参考：`ai-dev-protocol/ONBOARDING.md`
